@@ -1,0 +1,310 @@
+{
+  "deep": {
+    "comment_count_distribution": {
+      "max": 67.0,
+      "median": 1.0,
+      "min": 0.0,
+      "p25": 0.0,
+      "p75": 2.0,
+      "p90": 7.0
+    },
+    "count": 400,
+    "critical_missing": {
+      "author": 0,
+      "comment_count": 0,
+      "created_at": 0,
+      "files_changed": 0,
+      "merged": 0,
+      "number": 0,
+      "provisional_score": 0,
+      "review_count": 0,
+      "selected_for_deep_dive": 0,
+      "title": 0,
+      "url": 0
+    },
+    "duplicate_pr_numbers": [],
+    "expected_count": 400,
+    "files_changed_distribution": {
+      "max": 106.0,
+      "median": 3.0,
+      "min": 1.0,
+      "p25": 2.0,
+      "p75": 7.0,
+      "p90": 14.100000000000023
+    },
+    "not_in_raw_count": 0,
+    "not_in_raw_examples": [],
+    "provisional_score_distribution": {
+      "max": 12.5,
+      "median": 12.5,
+      "min": 12.0,
+      "p25": 12.0,
+      "p75": 12.5,
+      "p90": 12.5
+    },
+    "required_fields_missing": {
+      "additions": 0,
+      "author": 0,
+      "body": 0,
+      "changed_files": 0,
+      "closed_at": 0,
+      "comment_count": 0,
+      "commits": 0,
+      "created_at": 0,
+      "deletions": 0,
+      "files_changed": 0,
+      "issue_comments": 0,
+      "labels": 0,
+      "linked_issues": 0,
+      "merged": 0,
+      "merged_at": 0,
+      "number": 0,
+      "provisional_score": 0,
+      "requested_reviewers": 0,
+      "review_comments": 0,
+      "review_count": 0,
+      "reviews": 0,
+      "selected_for_deep_dive": 0,
+      "state": 0,
+      "title": 0,
+      "updated_at": 0,
+      "url": 0
+    },
+    "review_count_distribution": {
+      "max": 40.0,
+      "median": 1.0,
+      "min": 0.0,
+      "p25": 1.0,
+      "p75": 3.0,
+      "p90": 5.0
+    },
+    "selected_false_count": 0,
+    "selected_false_examples": [],
+    "top_deep_prs": [
+      {
+        "author": "carlos-marchal-ph",
+        "comment_count": 40,
+        "files_changed": 40,
+        "number": 56763,
+        "review_count": 40,
+        "score": 12.5,
+        "title": "feat(llma): ai events strip fixes",
+        "url": "https://github.com/PostHog/posthog/pull/56763"
+      },
+      {
+        "author": "tomasfarias",
+        "comment_count": 29,
+        "files_changed": 17,
+        "number": 56776,
+        "review_count": 23,
+        "score": 12.5,
+        "title": "feat: New file download batch export ",
+        "url": "https://github.com/PostHog/posthog/pull/56776"
+      },
+      {
+        "author": "pauldambra",
+        "comment_count": 20,
+        "files_changed": 4,
+        "number": 57511,
+        "review_count": 18,
+        "score": 12.5,
+        "title": "feat(subscriptions): bill AI summaries to customer and double active caps",
+        "url": "https://github.com/PostHog/posthog/pull/57511"
+      },
+      {
+        "author": "pauldambra",
+        "comment_count": 24,
+        "files_changed": 11,
+        "number": 56838,
+        "review_count": 14,
+        "score": 12.5,
+        "title": "feat(replay): surface AI summary outcome on ViewRecordingButton tooltip",
+        "url": "https://github.com/PostHog/posthog/pull/56838"
+      },
+      {
+        "author": "pauldambra",
+        "comment_count": 15,
+        "files_changed": 2,
+        "number": 56758,
+        "review_count": 14,
+        "score": 12.5,
+        "title": "fix(kea): break logic graph cycles after unmount via cycleBreaker plugin",
+        "url": "https://github.com/PostHog/posthog/pull/56758"
+      },
+      {
+        "author": "fuziontech",
+        "comment_count": 11,
+        "files_changed": 3,
+        "number": 57023,
+        "review_count": 12,
+        "score": 12.5,
+        "title": "refactor(duckling): share backfill duckgres conn per asset and tighten exception handling",
+        "url": "https://github.com/PostHog/posthog/pull/57023"
+      },
+      {
+        "author": "pauldambra",
+        "comment_count": 19,
+        "files_changed": 4,
+        "number": 56643,
+        "review_count": 10,
+        "score": 12.5,
+        "title": "feat(visual-review): keyboard nav, persisted comparison mode, autocapture data-attrs",
+        "url": "https://github.com/PostHog/posthog/pull/56643"
+      },
+      {
+        "author": "andrewm4894",
+        "comment_count": 11,
+        "files_changed": 18,
+        "number": 56938,
+        "review_count": 8,
+        "score": 12.5,
+        "title": "feat(signals): expose signal reports and source configs via MCP",
+        "url": "https://github.com/PostHog/posthog/pull/56938"
+      },
+      {
+        "author": "pauldambra",
+        "comment_count": 14,
+        "files_changed": 5,
+        "number": 57366,
+        "review_count": 7,
+        "score": 12.5,
+        "title": "fix(taxonomic-filter): stop closed and empty result events from over-firing",
+        "url": "https://github.com/PostHog/posthog/pull/57366"
+      },
+      {
+        "author": "pauldambra",
+        "comment_count": 12,
+        "files_changed": 4,
+        "number": 57433,
+        "review_count": 7,
+        "score": 12.5,
+        "title": "perf(insights): upgrade search to pg_trgm word similarity",
+        "url": "https://github.com/PostHog/posthog/pull/57433"
+      }
+    ],
+    "types": {
+      "comment_count": {
+        "int": 400
+      },
+      "files_changed": {
+        "int": 400
+      },
+      "provisional_score": {
+        "float": 400
+      },
+      "review_count": {
+        "int": 400
+      }
+    },
+    "unique_pr_numbers": 400,
+    "zero_comment_count": 185,
+    "zero_files_changed_count": 0,
+    "zero_review_count": 71
+  },
+  "overall": {
+    "deep_count": 400,
+    "deep_duplicate_numbers": true,
+    "deep_file": "deep_prs.json",
+    "deep_ok": true,
+    "deep_selected_flags_ok": true,
+    "deep_subset_of_raw": true,
+    "merged_flag_consistency_ok": true,
+    "raw_count": 8853,
+    "raw_duplicate_numbers": true,
+    "raw_file": "raw_prs.json",
+    "raw_ok": true
+  },
+  "raw": {
+    "author_missing_count": 0,
+    "count": 8853,
+    "created_at_missing_count": 0,
+    "critical_missing": {
+      "author": 0,
+      "created_at": 0,
+      "merged": 0,
+      "number": 0,
+      "provisional_score": 0,
+      "selected_for_deep_dive": 0,
+      "title": 0,
+      "url": 0
+    },
+    "deep_missing_from_raw_count": 0,
+    "deep_missing_from_raw_examples": [],
+    "duplicate_pr_numbers": [],
+    "expected_deep_count": 400,
+    "merged_flag_mismatch_count": 0,
+    "merged_flag_mismatch_examples": [],
+    "merged_pr_count": 6996,
+    "provisional_score": {
+      "max": 12.5,
+      "median": 9.0,
+      "min": 0.0,
+      "p25": 6.0,
+      "p75": 11.0,
+      "p90": 12.0
+    },
+    "raw_selected_count": 400,
+    "raw_selected_equals_deep_count": true,
+    "raw_selected_in_deep_missing_count": 0,
+    "required_fields_missing": {
+      "author": 0,
+      "body": 0,
+      "closed_at": 0,
+      "created_at": 0,
+      "labels": 0,
+      "merged": 0,
+      "merged_at": 0,
+      "number": 0,
+      "provisional_score": 0,
+      "selected_for_deep_dive": 0,
+      "state": 0,
+      "title": 0,
+      "updated_at": 0,
+      "url": 0
+    },
+    "title_missing_count": 0,
+    "top_authors_by_pr_count": [
+      [
+        "pauldambra",
+        405
+      ],
+      [
+        "andrewm4894",
+        322
+      ],
+      [
+        "sampennington",
+        316
+      ],
+      [
+        "webjunkie",
+        255
+      ],
+      [
+        "sakce",
+        205
+      ],
+      [
+        "thmsobrmlr",
+        184
+      ],
+      [
+        "skoob13",
+        177
+      ],
+      [
+        "rnegron",
+        163
+      ],
+      [
+        "MattPua",
+        161
+      ],
+      [
+        "haacked",
+        148
+      ]
+    ],
+    "unique_pr_numbers": 8853
+  }
+}

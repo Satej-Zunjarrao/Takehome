@@ -1,0 +1,307 @@
+[
+  {
+    "display_rank": 1,
+    "display_rank_label": "#1",
+    "evidence": [
+      {
+        "number": 57511,
+        "source": "raw",
+        "title": "feat(subscriptions): bill AI summaries to customer and double active caps",
+        "type": "pr",
+        "url": "https://github.com/PostHog/posthog/pull/57511"
+      },
+      {
+        "number": 57433,
+        "source": "raw",
+        "title": "perf(insights): upgrade search to pg_trgm word similarity",
+        "type": "pr",
+        "url": "https://github.com/PostHog/posthog/pull/57433"
+      },
+      {
+        "number": 57419,
+        "source": "raw",
+        "title": "chore(observability): split slack config preflight spans + instrument db hit",
+        "type": "pr",
+        "url": "https://github.com/PostHog/posthog/pull/57419"
+      },
+      {
+        "number": 57405,
+        "source": "raw",
+        "title": "fix(visual-review): stop stale-run banner collapsing into a vertical strip",
+        "type": "pr",
+        "url": "https://github.com/PostHog/posthog/pull/57405"
+      },
+      {
+        "number": 57396,
+        "source": "raw",
+        "title": "feat(taxonomy): remove 'taxonomy entry missing' frontend reporter",
+        "type": "pr",
+        "url": "https://github.com/PostHog/posthog/pull/57396"
+      }
+    ],
+    "explanation": "#1 because leverage (100.0) and delivery (92.7) were strongest, with supporting quality, ownership, and consistency signals.",
+    "final_score": 95.6824751580849,
+    "final_score_display": 95.68,
+    "is_tied_with_previous": false,
+    "login": "pauldambra",
+    "rank": 1,
+    "subscores": {
+      "consistency": 94.62962962962963,
+      "delivery": 92.68292682926827,
+      "leverage": 100.0,
+      "ownership": 99.99999999999999,
+      "quality": 90.24390243902435
+    },
+    "weights": {
+      "consistency": 0.1,
+      "delivery": 0.25,
+      "leverage": 0.3,
+      "ownership": 0.15,
+      "quality": 0.2
+    }
+  },
+  {
+    "display_rank": 2,
+    "display_rank_label": "#2",
+    "evidence": [
+      {
+        "number": 57240,
+        "source": "raw",
+        "title": "feat(provisioning): allow partners to override the provisioned PAT label",
+        "type": "pr",
+        "url": "https://github.com/PostHog/posthog/pull/57240"
+      },
+      {
+        "number": 56835,
+        "source": "raw",
+        "title": "chore(mcp): generate OAUTH_SCOPES_SUPPORTED from posthog/scopes.py",
+        "type": "pr",
+        "url": "https://github.com/PostHog/posthog/pull/56835"
+      },
+      {
+        "number": 56807,
+        "source": "raw",
+        "title": "fix(integrations): use sandbox secret for Stripe sandbox installs",
+        "type": "pr",
+        "url": "https://github.com/PostHog/posthog/pull/56807"
+      },
+      {
+        "number": 56619,
+        "source": "raw",
+        "title": "fix(agentic-provisioning): scope provisioned PAT to authorized team",
+        "type": "pr",
+        "url": "https://github.com/PostHog/posthog/pull/56619"
+      },
+      {
+        "number": 56404,
+        "source": "raw",
+        "title": "fix(stripe-app): add CSP trailing slashes and fallback for environment.constants",
+        "type": "pr",
+        "url": "https://github.com/PostHog/posthog/pull/56404"
+      }
+    ],
+    "explanation": "#2 because leverage (100.0) and delivery (89.7) were strongest, with supporting quality, ownership, and consistency signals.",
+    "final_score": 94.34770243553847,
+    "final_score_display": 94.35,
+    "is_tied_with_previous": false,
+    "login": "MattBro",
+    "rank": 2,
+    "subscores": {
+      "consistency": 92.6048951048951,
+      "delivery": 89.6537297489763,
+      "leverage": 100.0,
+      "ownership": 97.5,
+      "quality": 90.24390243902435
+    },
+    "weights": {
+      "consistency": 0.1,
+      "delivery": 0.25,
+      "leverage": 0.3,
+      "ownership": 0.15,
+      "quality": 0.2
+    }
+  },
+  {
+    "display_rank": 3,
+    "display_rank_label": "#3",
+    "evidence": [
+      {
+        "number": 57651,
+        "source": "raw",
+        "title": "fix(llma): guard undefined condition.properties in evaluations table",
+        "type": "pr",
+        "url": "https://github.com/PostHog/posthog/pull/57651"
+      },
+      {
+        "number": 56938,
+        "source": "raw",
+        "title": "feat(signals): expose signal reports and source configs via MCP",
+        "type": "pr",
+        "url": "https://github.com/PostHog/posthog/pull/56938"
+      },
+      {
+        "number": 56701,
+        "source": "raw",
+        "title": "feat(llma): add prefix grouping to skills list",
+        "type": "pr",
+        "url": "https://github.com/PostHog/posthog/pull/56701"
+      },
+      {
+        "number": 56519,
+        "source": "raw",
+        "title": "feat(llma): remove dogfood team allowlist for eval-report schedulers",
+        "type": "pr",
+        "url": "https://github.com/PostHog/posthog/pull/56519"
+      },
+      {
+        "number": 56394,
+        "source": "raw",
+        "title": "chore(signals): add emit_signals_from_llm management command",
+        "type": "pr",
+        "url": "https://github.com/PostHog/posthog/pull/56394"
+      }
+    ],
+    "explanation": "#3 because leverage (100.0) and delivery (93.9) were strongest, with supporting quality, ownership, and consistency signals.",
+    "final_score": 93.78023214243116,
+    "final_score_display": 93.78,
+    "is_tied_with_previous": false,
+    "login": "andrewm4894",
+    "rank": 3,
+    "subscores": {
+      "consistency": 94.72049689440993,
+      "delivery": 93.90243902439023,
+      "leverage": 100.0,
+      "ownership": 83.05725971370147,
+      "quality": 91.86991869918697
+    },
+    "weights": {
+      "consistency": 0.1,
+      "delivery": 0.25,
+      "leverage": 0.3,
+      "ownership": 0.15,
+      "quality": 0.2
+    }
+  },
+  {
+    "display_rank": 4,
+    "display_rank_label": "#4",
+    "evidence": [
+      {
+        "number": 57503,
+        "source": "raw",
+        "title": "docs(hog-charts): add TESTING.md conventions doc",
+        "type": "pr",
+        "url": "https://github.com/PostHog/posthog/pull/57503"
+      },
+      {
+        "number": 57502,
+        "source": "raw",
+        "title": "chore(hog-charts): align BarChart tests with TESTING.md",
+        "type": "pr",
+        "url": "https://github.com/PostHog/posthog/pull/57502"
+      },
+      {
+        "number": 57488,
+        "source": "raw",
+        "title": "feat(hog-charts): add trendLines + comparisonOf config to TimeSeriesLineChart",
+        "type": "pr",
+        "url": "https://github.com/PostHog/posthog/pull/57488"
+      },
+      {
+        "number": 57487,
+        "source": "raw",
+        "title": "feat(hog-charts): add confidenceIntervals + movingAverage config to TimeSeriesLineChart",
+        "type": "pr",
+        "url": "https://github.com/PostHog/posthog/pull/57487"
+      },
+      {
+        "number": 57394,
+        "source": "raw",
+        "title": "fix(hog-charts): scrub NaN from percent stack and round caps per axis",
+        "type": "pr",
+        "url": "https://github.com/PostHog/posthog/pull/57394"
+      }
+    ],
+    "explanation": "#4 because leverage (100.0) and delivery (85.4) were strongest, with supporting quality, ownership, and consistency signals.",
+    "final_score": 90.73491046619324,
+    "final_score_display": 90.73,
+    "is_tied_with_previous": false,
+    "login": "sampennington",
+    "rank": 4,
+    "subscores": {
+      "consistency": 92.95886075949366,
+      "delivery": 85.36585365853654,
+      "leverage": 100.0,
+      "ownership": 93.33333333333333,
+      "quality": 80.4878048780487
+    },
+    "weights": {
+      "consistency": 0.1,
+      "delivery": 0.25,
+      "leverage": 0.3,
+      "ownership": 0.15,
+      "quality": 0.2
+    }
+  },
+  {
+    "display_rank": 5,
+    "display_rank_label": "#5",
+    "evidence": [
+      {
+        "number": 57374,
+        "source": "raw",
+        "title": "fix(mcp): Simplify scopes.py loading with runpy instead of importlib",
+        "type": "pr",
+        "url": "https://github.com/PostHog/posthog/pull/57374"
+      },
+      {
+        "number": 57334,
+        "source": "raw",
+        "title": "fix(visual-review): drop overview sparkline, swap in cheap stability signals",
+        "type": "pr",
+        "url": "https://github.com/PostHog/posthog/pull/57334"
+      },
+      {
+        "number": 57223,
+        "source": "raw",
+        "title": "fix(visual-review): anchor universe on completed runs and key history on baseline_artifact",
+        "type": "pr",
+        "url": "https://github.com/PostHog/posthog/pull/57223"
+      },
+      {
+        "number": 57208,
+        "source": "raw",
+        "title": "fix(devex): Improve agent context guidance in PR template and AGENTS.md",
+        "type": "pr",
+        "url": "https://github.com/PostHog/posthog/pull/57208"
+      },
+      {
+        "number": 57075,
+        "source": "raw",
+        "title": "chore(devex): use @tailwindcss/vite plugin in start-vite",
+        "type": "pr",
+        "url": "https://github.com/PostHog/posthog/pull/57075"
+      }
+    ],
+    "explanation": "#5 because leverage (81.5) and delivery (91.5) were strongest, with supporting quality, ownership, and consistency signals.",
+    "final_score": 88.91616543427875,
+    "final_score_display": 88.92,
+    "is_tied_with_previous": false,
+    "login": "webjunkie",
+    "rank": 5,
+    "subscores": {
+      "consistency": 92.40196078431373,
+      "delivery": 91.46341463414632,
+      "leverage": 81.53846153846155,
+      "ownership": 97.5,
+      "quality": 88.61788617886175
+    },
+    "weights": {
+      "consistency": 0.1,
+      "delivery": 0.25,
+      "leverage": 0.3,
+      "ownership": 0.15,
+      "quality": 0.2
+    }
+  }
+]
